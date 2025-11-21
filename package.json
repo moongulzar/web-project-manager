@@ -1,0 +1,62 @@
+{
+  "name": "web-project-manager",
+  "displayName": "Web Project Manager",
+  "description": "The tool every web developer needs: one-click clean production export. Auto-includes only used assets, minifies code, and lists unused files in LEFTOVERS.md.",
+  "version": "1.0.2",
+  "publisher": "MoonGulzar",
+  "icon": "media/icon.png",
+  "license": "MIT",
+
+  "keywords": [
+    "clean",
+    "export",
+    "production",
+    "build",
+    "deploy",
+    "optimize",
+    "minify",
+    "assets",
+    "html",
+    "css",
+    "javascript",
+    "website",
+    "static",
+    "frontend",
+    "backend",
+    "MoonGulzar"
+  ],
+
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "webProjectManager.export",
+        "title": "Web Project Manager: Export Production Build"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/clean-css": "^4.2.11",
+    "@types/html-minifier-terser": "^7.0.2",
+    "@types/node": "^18.19.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "clean-css": "^5.3.2",
+    "html-minifier-terser": "^7.2.0",
+    "terser": "^5.26.0"
+  }
+}
